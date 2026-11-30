@@ -8,11 +8,11 @@ Hong Kong · [alanpally.com](https://alanpally.com) · [alanvane@alanpally.com](
 
 ### [image-bot-cf](https://github.com/Alanpally/image-bot-cf)
 
-An [Imgbot](https://github.com/imgbot/Imgbot)-compatible image optimization bot, rebuilt end to end on Cloudflare.
+An image optimization bot for GitHub, built on Cloudflare.
 
 Install the GitHub App and it watches your repositories: when a push touches an
 image, it opens a pull request containing the lighter version. Lossless
-compression by default.
+compression by default, and existing `.imgbotconfig` files keep working.
 
 Only strictly smaller, decode-validated files ever replace your originals —
 when in doubt, it keeps your file.
