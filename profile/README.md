@@ -1,6 +1,6 @@
 # Alanpally.ai
 
-Hong Kong · [alanpally.com](https://alanpally.com) · [alan.vane@alanpally.com](mailto:alan.vane@alanpally.com)
+Hong Kong · [alanpally.com](https://alanpally.com) · [alanvane@alanpally.com](mailto:alanvane@alanpally.com)
 
 ---
 
@@ -26,7 +26,7 @@ when in doubt, it keeps your file.
 ## Contact
 
 - Website — [alanpally.com](https://alanpally.com)
-- Email — [alan.vane@alanpally.com](mailto:alan.vane@alanpally.com)
+- Email — [alanvane@alanpally.com](mailto:alanvane@alanpally.com)
 - Organization verified for the domain `alanpally.com`
 
 <!--
